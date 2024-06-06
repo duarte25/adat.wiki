@@ -16,6 +16,8 @@ SEMIRREBOQUE
 TRAILER
 VEICULO ARTICULADO
 VEICULO CONJUGADO
+
+https://echarts.apache.org/examples/en/index.html
 3. Ônibus e Veículos de Transporte Coletivo
 ONIBUS
 MICRO-ONIBUS
